@@ -1,0 +1,5 @@
+noise standard deviation,raw accuracy,PCA accuracy
+0.0,69.27%,66.59%
+0.05,67.78%,65.11%
+0.1,64.81%,61.54%
+0.2,54.11%,49.12%
